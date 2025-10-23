@@ -3,6 +3,7 @@ use rasterizer::maths::{Float2, Float3, point_in_triangle};
 use rasterizer::renderer::RenderTarget;
 use rasterizer::mesh::Mesh;
 
+//peak
 fn render(model: &mut Mesh, target: &mut RenderTarget){
     for i in (0..model.indices.len()).step_by(3){
         let a: Float2 = model.vertices[model.indices[i] as usize].to_screen(target.size);
